@@ -87,4 +87,4 @@ def deletar_filme(id_filme):
         finally:
             cursor.close()
             conexao.commit()
-print(deletar_filme(2))
+# print(deletar_filme(2))
