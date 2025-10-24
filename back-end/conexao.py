@@ -19,6 +19,7 @@ def conector():
         )
         cursor = conexao.cursor()
         print("Conexão estabelicida")
+        return conexao, cursor
     except Exception as erro:
         print(f"Erro de coxao: {erro}")
         return Nome, Nome
